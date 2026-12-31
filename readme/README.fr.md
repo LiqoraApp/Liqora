@@ -12,6 +12,24 @@
 
 Passe la souris : le verre se soulève autour des icônes, comme de l’eau. Tout est transparent, tu vois ton fond d’écran à travers. Tes applis, elles, restent comme elles sont.
 
+<p align="center"><img src="../docs/island.jpg" alt="Une île en haut de l’écran" width="860"></p>
+
+### Une île en haut de l’écran
+
+La musique, le son, un minuteur, tes messages : elle s’agrandit quand il se passe quelque chose, et s’ouvre sous ta souris.
+
+<p align="center"><img src="../docs/settings.jpg" alt="Ses propres Paramètres" width="860"></p>
+
+### Ses propres Paramètres
+
+Écrans, son, Wi-Fi, Bluetooth, applis et même les mises à jour de Windows, dans une fenêtre en verre.
+
+<p align="center"><img src="../docs/tasks.jpg" alt="Son propre Gestionnaire des tâches" width="860"></p>
+
+### Son propre Gestionnaire des tâches
+
+Ce qui tourne, ce que ça consomme, et ce qui se lance avec le PC. Ctrl + Maj + Échap l’ouvre.
+
 <p align="center"><img src="../docs/control-centre.jpg" alt="Tout sous la main" width="860"></p>
 
 ### Tout sous la main
@@ -28,13 +46,13 @@ Active-le, et les icônes de toutes tes applis prennent la couleur de ton fond d
 
 ### Ta musique en grand
 
-Clique sur la pochette et le morceau prend tout l’écran. Le fond ondule au rythme.
+Clique sur la pochette et le morceau prend tout l’écran. Tout bouge au rythme.
 
 <p align="center"><img src="../docs/widgets.jpg" alt="Des widgets sur le bureau" width="860"></p>
 
 ### Des widgets sur le bureau
 
-Heure, météo, état du PC, musique. Tu les places où tu veux.
+Heure, météo, état du PC, musique, et les tiens, avec tes photos. Sur chaque écran, où tu veux.
 
 <p align="center"><img src="../docs/wallpapers.jpg" alt="Des fonds d’écran déjà prêts" width="860"></p>
 
@@ -62,7 +80,7 @@ Quinze images en verre liquide, faites pour aller avec. Le tien revient quand tu
 
 **Wallpaper Engine ?**<br>Il se met en pause quand tu choisis un de nos fonds, et repart quand tu remets le tien.
 
-**Qu’est-ce qui part sur Internet ?**<br>Deux choses : la recherche de mise à jour, ici sur GitHub, et la météo si tu donnes une ville. Rien sur toi, rien sur ce que tu fais.
+**Qu’est-ce qui part sur Internet ?**<br>La recherche de mise à jour, ici sur GitHub. La météo, si tu donnes une ville. Les paroles, si tu dis oui : le titre et l’artiste vont à LRCLIB. Rien d’autre.
 
 **C’est vraiment gratuit ?**<br>Oui, sans pub et sans version payante.
 

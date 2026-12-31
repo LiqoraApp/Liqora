@@ -12,6 +12,24 @@
 
 Hover it and the glass rises around the icons, like water. Everything is clear: you see your wallpaper through it. Your apps stay as they are.
 
+<p align="center"><img src="docs/island.jpg" alt="An island at the top of your screen" width="860"></p>
+
+### An island at the top of your screen
+
+Music, sound, a timer, your messages: it grows when something happens, and opens under your mouse.
+
+<p align="center"><img src="docs/settings.jpg" alt="Its own Settings" width="860"></p>
+
+### Its own Settings
+
+Displays, sound, Wi-Fi, Bluetooth, apps and even Windows updates, in one glass window.
+
+<p align="center"><img src="docs/tasks.jpg" alt="Its own Task Manager" width="860"></p>
+
+### Its own Task Manager
+
+What runs, what it uses, and what starts with your PC. Ctrl + Shift + Esc opens it.
+
 <p align="center"><img src="docs/control-centre.jpg" alt="Everything at hand" width="860"></p>
 
 ### Everything at hand
@@ -28,13 +46,13 @@ Turn it on and the icons of all your apps take the colour of your wallpaper. Cha
 
 ### Your music, full screen
 
-Click the cover and the song takes the whole screen. The background waves to the beat.
+Click the cover and the song takes the whole screen. Everything moves to the beat.
 
 <p align="center"><img src="docs/widgets.jpg" alt="Widgets on your desktop" width="860"></p>
 
 ### Widgets on your desktop
 
-Time, weather, PC status, music. Put them where you like.
+Time, weather, PC status, music, and your own, with your photos. On every screen, where you like.
 
 <p align="center"><img src="docs/wallpapers.jpg" alt="Wallpapers, ready to use" width="860"></p>
 
@@ -62,7 +80,7 @@ Fifteen liquid glass pictures made to match. Yours comes back whenever you want.
 
 **Wallpaper Engine?**<br>It pauses when you pick one of our wallpapers, and goes on when you put yours back.
 
-**What goes over the Internet?**<br>Two things: the update check, here on GitHub, and the weather if you give a city. Nothing about you, nothing about what you do.
+**What goes over the Internet?**<br>The update check, here on GitHub. The weather, if you give a city. Lyrics, if you say yes: the title and the artist go to LRCLIB. Nothing else.
 
 **Is it really free?**<br>Yes, with no ads and no paid version.
 

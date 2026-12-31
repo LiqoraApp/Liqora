@@ -6,5 +6,5 @@ body:
     attributes: { label: "What happens?", description: "Hide anything private in your pictures." }
     validations: { required: true }
   - type: input
-    attributes: { label: "Version", placeholder: "1.7.0" }
+    attributes: { label: "Version", placeholder: "1.8.0" }
     validations: { required: true }
