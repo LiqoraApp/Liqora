@@ -80,7 +80,7 @@ Fifteen liquid glass pictures made to match. Yours comes back whenever you want.
 
 **Wallpaper Engine?**<br>It pauses when you pick one of our wallpapers, and goes on when you put yours back.
 
-**What goes over the Internet?**<br>The update check, here on GitHub. The weather, if you give a city. Lyrics, if you say yes: the title and the artist go to LRCLIB. And, to show how many people use it, the app adds 1 every ten minutes to a free counter, Abacus (jasoncameron.dev), which like any site sees the address of the call. The app tells you first and you can say no. Nothing else.
+**What goes over the Internet?**<br>The update check, here on GitHub. The weather, if you give a city. Lyrics, if you say yes: the title and the artist go to LRCLIB. And, to show how many people use it, the app keeps a line open to our counter, hosted by Cloudflare, that only says “I am open”: no name, and your address is not written down. The app tells you first and you can say no. Nothing else.
 
 **Is it really free?**<br>Yes, with no ads and no paid version.
 
