@@ -80,7 +80,7 @@ Quinze images en verre liquide, faites pour aller avec. Le tien revient quand tu
 
 **Wallpaper Engine ?**<br>Il se met en pause quand tu choisis un de nos fonds, et repart quand tu remets le tien.
 
-**Qu’est-ce qui part sur Internet ?**<br>La recherche de mise à jour, ici sur GitHub. La météo, si tu donnes une ville. Les paroles, si tu dis oui : le titre et l’artiste vont à LRCLIB. Et, quand le compteur sera en ligne, « je suis ouverte », pour montrer combien de personnes l’utilisent : ni nom, ni adresse gardée. L’appli te prévient avant et tu peux dire non. Rien d’autre.
+**Qu’est-ce qui part sur Internet ?**<br>La recherche de mise à jour, ici sur GitHub. La météo, si tu donnes une ville. Les paroles, si tu dis oui : le titre et l’artiste vont à LRCLIB. Et, pour montrer combien de personnes l’utilisent, l’appli ajoute 1 toutes les dix minutes à un compteur gratuit, Abacus (jasoncameron.dev), qui voit l’adresse de l’appel comme n’importe quel site. L’appli te prévient avant et tu peux dire non. Rien d’autre.
 
 **C’est vraiment gratuit ?**<br>Oui, sans pub et sans version payante.
 
