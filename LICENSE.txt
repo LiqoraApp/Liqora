@@ -4,7 +4,7 @@ Copyright (c) 2026 Liqora. All rights reserved.
 1. Liqora is free of charge. You may install and use it on all your PCs, at home or at work.
 2. You may share the link of the official site, and show Liqora in pictures and videos.
 3. Without written permission you may not sell Liqora, modify it to redistribute it, publish it under another name, or add anything to it before sharing it.
-4. Liqora sends nothing about you. Your settings, notes and city stay on your PC. It uses the Internet for two things: looking for an update on GitHub, and asking Open-Meteo for the weather if you gave a city.
+4. Liqora sends nothing about you. Your settings, notes and city stay on your PC. It uses the Internet to look for an update on GitHub, to ask Open-Meteo for the weather if you gave a city, to look for lyrics on LRCLIB if you turn them on, and to tell our counter, hosted by Cloudflare, that the app is open. Every open app is counted, without a name and without writing down your address.
 5. Liqora hides the Windows taskbar while it is open and gives it back when it closes. It changes no file of Windows.
 6. Liqora is provided as is, without warranty. Within the limits of the law, its authors are not liable for damages linked to its use.
 7. Liqora is not made, approved or supported by Microsoft. Windows is a trademark of Microsoft.
@@ -18,7 +18,7 @@ Copyright (c) 2026 Liqora. Tous droits réservés.
 1. Liqora est gratuit. Tu peux l'installer et l'utiliser sur tous tes PC, chez toi ou au travail.
 2. Tu peux partager le lien du site officiel et montrer Liqora en photo ou en vidéo.
 3. Sans accord écrit, il est interdit de vendre Liqora, de le modifier pour le redistribuer, de le publier sous un autre nom ou d'y ajouter quoi que ce soit avant de le partager.
-4. Liqora n'envoie rien sur toi. Tes réglages, tes notes et ta ville restent sur ton PC. Il contacte Internet pour deux choses : chercher une mise à jour sur GitHub, et demander la météo à Open-Meteo si tu as donné une ville.
+4. Liqora n'envoie rien sur toi. Tes réglages, tes notes et ta ville restent sur ton PC. Il contacte Internet pour chercher une mise à jour sur GitHub, demander la météo à Open-Meteo si tu as donné une ville, chercher les paroles sur LRCLIB si tu les allumes, et dire à notre compteur, hébergé chez Cloudflare, que l'appli est ouverte. Toutes les applis ouvertes sont comptées, sans nom et sans noter ton adresse.
 5. Liqora cache la barre des tâches de Windows pendant qu'il est ouvert et la remet quand il se ferme. Il ne modifie aucun fichier de Windows.
 6. Liqora est fourni tel quel, sans garantie. Dans les limites de la loi, ses auteurs ne sont pas responsables des dommages liés à son utilisation.
 7. Liqora n'est ni fait, ni approuvé, ni soutenu par Microsoft. Windows est une marque de Microsoft.
