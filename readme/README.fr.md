@@ -74,7 +74,7 @@ Quinze images en verre liquide, faites pour aller avec. Le tien revient quand tu
 
 **Et dans mes jeux ?**<br>Rien. Liqora se cache dès qu’un jeu ou une vidéo prend tout l’écran, et n’ajoute aucun effet dans les fenêtres des jeux.
 
-**Mes applis changent ?**<br>Non, elles gardent leur apparence. Seuls leurs bords ondulent quand la souris passe, et ça s’éteint dans les réglages. Si tu veux voir un peu à travers, il y a une option, éteinte au départ.
+**Mes applis changent ?**<br>Non, elles gardent leur apparence. Leurs bords ondulent quand la souris passe, et une fenêtre fond en gouttes de verre quand tu la réduis ou la fermes. Les deux s’éteignent dans les réglages. Si tu veux voir un peu à travers, il y a une option, éteinte au départ.
 
 **Comment retrouver la barre de Windows ?**<br>Réglages, Démarrage, Quitter. Elle revient tout de suite. Aucun fichier de Windows n’est modifié.
 

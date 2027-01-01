@@ -74,7 +74,7 @@ Fifteen liquid glass pictures made to match. Yours comes back whenever you want.
 
 **What about my games?**<br>Nothing changes. Liqora hides as soon as a game or a video goes full screen, and adds no effect inside game windows.
 
-**Do my apps change?**<br>No, they keep their look. Only their edges wave when the mouse goes by, and you can turn that off. An option, off at first, makes them a little see-through.
+**Do my apps change?**<br>No, they keep their look. Their edges wave when the mouse goes by, and a window melts into drops of glass when you minimise or close it. You can turn both off. An option, off at first, makes them a little see-through.
 
 **How do I get the Windows taskbar back?**<br>Settings, Startup, Quit. It comes back at once. No Windows file is changed.
 
