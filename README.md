@@ -42,6 +42,12 @@ Wi-Fi, Bluetooth, music, brightness, sound: one click, and each button is its ow
 
 Turn it on and the icons of all your apps take the colour of your wallpaper. Change the wallpaper, they change with it.
 
+<p align="center"><img src="docs/pocket.jpg" alt="The pocket of drops" width="860"></p>
+
+### The pocket of drops
+
+Let go of a file, a picture, a link or some text on the bar: it stays there as a drop of glass. Take it back later and drop it into another app.
+
 <p align="center"><img src="docs/music.jpg" alt="Your music, full screen" width="860"></p>
 
 ### Your music, full screen

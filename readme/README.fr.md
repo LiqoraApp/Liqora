@@ -42,6 +42,12 @@ Wi-Fi, Bluetooth, musique, luminosité, son : un clic, et chaque bouton est sa p
 
 Active-le, et les icônes de toutes tes applis prennent la couleur de ton fond d’écran. Change de fond, elles changent avec lui.
 
+<p align="center"><img src="../docs/pocket.jpg" alt="La poche à gouttes" width="860"></p>
+
+### La poche à gouttes
+
+Lâche un fichier, une image, un lien ou un texte sur la barre : il y reste en goutte de verre. Reprends-le plus tard, et dépose-le dans une autre appli.
+
 <p align="center"><img src="../docs/music.jpg" alt="Ta musique en grand" width="860"></p>
 
 ### Ta musique en grand
